@@ -1,0 +1,484 @@
+:root {
+  --primary-color: black;
+  --secondary-color: #9d4edd;
+  --text-color: #ffffff;
+}
+
+/* @import url("https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Rubik:wght@400;500&display=swap");
+  
+  :root {
+    --font-heading: "Luckiest Guy", cursive;
+    --font-body: "Rubik", sans-serif;
+  } */
+
+h1,
+.logo {
+  font-family: var(--font-heading);
+}
+
+body,
+label,
+input {
+  font-family: var(--font-heading);
+}
+
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+  background-color: var(--primary-color);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding-bottom: 150px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem 2rem;
+  color: var(--secondary-color);
+  border: 1px solid var(--secondary-color);
+}
+nav h1 {
+  text-align: center;
+  margin: 0;
+}
+
+section.playerNames {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+  gap: 5px;
+}
+
+section.playerNames h2 {
+  font-family: var(--font-heading);
+  color: var(--secondary-color);
+}
+
+.playersInput {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+.playersInput input {
+  font-size: 1.5rem;
+}
+
+.player {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 300px; /* Prevents stretching */
+}
+input:focus {
+  scale: 1.2;
+  transition: 0.3s ease-out all;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.player label {
+  font-size: 1rem;
+  color: var(--secondary-color);
+}
+
+.player input {
+  flex: 1; /* Makes input take up remaining space */
+  min-width: 150px;
+  border: none;
+  color: var(--text-color);
+  padding: 10px;
+  outline: none;
+  border-bottom: 2px solid var(--secondary-color);
+  background-color: var(--primary-color);
+}
+
+section.gameType {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 2rem;
+  gap: 10px;
+}
+
+section.gameType h2 {
+  font-family: var(--font-heading);
+  color: var(--secondary-color);
+}
+
+.choosingGameType {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  justify-content: center;
+  flex-wrap: wrap; /* Allows wrapping on small screens */
+}
+
+.choosingGameType button {
+  flex: 1; /* Makes buttons take equal space */
+  min-width: 120px;
+  padding: 1rem;
+  text-align: center;
+}
+button:disabled {
+  opacity: 0.5;
+}
+section.choosingXisti {
+  margin-top: 1px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.choosingXisti h2 {
+  color: var(--secondary-color);
+  font-family: var(--font-heading);
+}
+
+.choosingXisti input {
+  color: var(--text-color);
+  outline-color: none;
+  border: 1px solid var(--secondary-color);
+  background-color: var(--primary-color);
+  font-size: 2rem;
+  width: 100px;
+  text-align: center;
+}
+
+.chooseSettings,
+.premiazeGasvla {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 2rem;
+  gap: 10px;
+}
+
+.settingsInputs,
+.gasvla {
+  color: var(--secondary-color);
+  font-size: 1rem;
+  display: flex;
+  font-size: 1.2rem;
+  gap: 10px;
+}
+
+.gameStartingBtn {
+  background-color: var(--text-color);
+  border: none;
+  color: var(--secondary-color);
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 10px 150px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  /* padding: 1.2rem 3rem; */
+  font-size: 1rem;
+  /* margin-top: 1rem; */
+}
+.restartBtn {
+  padding: 1rem;
+}
+.Result-page {
+  /* background-color: var(--secondary-color); */
+  /* color: #9d4edd; */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.sortingCards {
+  border: 2px solid #9d4edd;
+  padding: 1rem;
+  border-radius: 5px;
+}
+.Result-page:focus {
+  /* background-color: red; */
+  border: yellow;
+}
+.gameStartingBtn:hover {
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  cursor: pointer;
+}
+.finish-buttons {
+  display: flex;
+  gap: 20px;
+}
+.finishBtn {
+  background-color: var(--text-color);
+  color: var(--secondary-color);
+  font-weight: bold;
+}
+.finishBtn:hover {
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  cursor: pointer;
+}
+button {
+  /* padding: 1.2rem 3rem; */
+  /* font-size: 1.5rem; */
+  border: none;
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  border-radius: 5px;
+  max-width: 150px;
+}
+main.gamePage {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+main.gamePage h2 {
+  text-align: center;
+  color: var(--secondary-color);
+}
+/* & .MuiDataGrid-columnHeaders {
+  display: fixed !important;
+} */
+.playerList {
+  display: flex;
+  justify-content: space-between;
+  background-color: red;
+}
+span {
+  font-size: 2rem;
+  color: var(--secondary-color);
+}
+footer {
+  position: fixed;
+  background-color: white;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  padding: 10px;
+}
+.keyboard {
+  position: fixed;
+  width: 100%;
+  left: 0;
+  bottom: 0;
+  /* background-color: #2b2936; */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-content: flex-start;
+  max-height: 150px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.keyboard button {
+  flex: 1;
+  font-size: 1rem;
+  padding: 1rem;
+  width: 100%;
+  max-width: fit-content;
+  min-width: 50px;
+  height: 50px;
+  flex-wrap: wrap;
+  border-radius: 50%;
+  box-shadow: 1px 1px 2px black;
+}
+.checkbox {
+  appearance: none;
+  width: 40px;
+  height: 20px;
+  background: #ccc;
+  border-radius: 10px;
+  position: relative;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkbox:checked {
+  background: var(--secondary-color);
+}
+
+.checkbox::before {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background: white;
+  border-radius: 50%;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.3s;
+}
+
+.checkbox:checked::before {
+  transform: translateX(20px);
+}
+.gameDrawInfo {
+  display: flex;
+  margin-top: 10px;
+  background-color: red;
+
+  color: white;
+  flex: 1;
+  font-size: 1.2rem;
+  padding: 1rem;
+  flex-wrap: wrap;
+  border-radius: 5px;
+  box-shadow: 1px 1px 2px black;
+}
+.sortedplayers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.resultBtns {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  padding: 2rem;
+}
+.teamPoints {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #9d4edd;
+  padding: 1rem;
+  gap: 20px;
+}
+.teamPoints h2 {
+  color: var(--secondary-color);
+  /* color: var(--secondary-color); */
+}
+.teamPoints span {
+  font-size: 1.5rem;
+  color: var(--text-color);
+}
+
+.teamPoints span {
+  font-family: 0.7rem;
+}
+.is-turn {
+  background-color: red;
+  outline: 5px solid var(--secondary-color);
+}
+@media (max-width: 515px) {
+  .keyboard {
+    grid-template-columns: repeat(3, 1fr);
+    max-height: 200px;
+    gap: 5px;
+  }
+  .keyboardDeleteBtn {
+    width: 100px !important;
+    border-radius: 4px !important;
+  }
+  .gameDrawInfo {
+    max-width: 100px;
+    background-color: red;
+    /* color: red; */
+    padding: 1rem;
+    font-size: 1rem;
+    border-radius: 4px;
+    margin-bottom: 3px;
+    /* height: 400px; */
+    /* padding: px;
+    font-size: 1.2rem;
+    font-family: 1rem; */
+  }
+  .player {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .choosingGameType button {
+    font-size: 1rem;
+    padding: 0.8rem;
+  }
+
+  .choosingXisti h2 {
+    font-size: 1.5rem;
+  }
+
+  .choosingXisti input {
+    font-size: 1.5rem;
+  }
+
+  .settingsInputs,
+  .premiazeGasvla {
+    flex-direction: column;
+  }
+
+  .gameStartingBtn {
+    font-size: 1.2rem;
+    padding: 1rem 2rem;
+  }
+
+  button {
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    font-size: 1rem;
+  }
+
+  main {
+    flex-direction: row;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  section.gameType {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 0rem;
+    margin-right: 1rem;
+    gap: 0px;
+  }
+  .chooseSettings {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 0rem;
+    gap: 10px;
+  }
+
+  .gameStartingBtn {
+    border: none;
+    border-radius: 5px;
+    width: 200px;
+    margin-right: 20px;
+    /* padding: 1rem 3rem; */
+    /* padding: 1.2rem 3rem; */
+    font-size: 1rem;
+    margin-top: 0rem;
+  }
+  .Result-page {
+    flex-direction: row;
+    gap: 100px;
+    margin-top: 1rem;
+  }
+
+  .resultRestartBtn {
+    display: flex;
+    padding: 1rem;
+  }
+}
