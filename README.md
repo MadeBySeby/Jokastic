@@ -30,10 +30,6 @@ A digital scorekeeping application for the popular Georgian card game **"Joker"*
 
 ---
 
-## 📸 Screenshots
-
-### 📊 Scoreboard Interface
-<img src="./src/images/image.png" width="600" alt="Joker Scoreboard">
 
 ---
 
